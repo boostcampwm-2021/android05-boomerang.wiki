@@ -16,6 +16,7 @@
 <br>
 [세부 기능 변경](https://github.com/boostcampwm-2021/android05-boomerang/wiki/%EA%B8%B0%EB%8A%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 <br>
+[SW Feature List](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week1:-SW-Feature-List)
 [1주차 회고](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week1-%ED%9A%8C%EA%B3%A0)
 <br>
 
