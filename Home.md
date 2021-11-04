@@ -11,6 +11,11 @@
 - 공부한 내용 게시하고 싶으면 작성할 것
 - 그룹단위로 한 활동에 대해서는 전부 작성할 것
 
+#### [Figma](https://www.figma.com/file/JAhZxdaoih8Q1iomZ9eyW8/Untitled?node-id=0%3A1)<br>
+
+#### [BackLog](https://docs.google.com/spreadsheets/d/15xdGdQ3HlaIV_E6vaCkGQcrl52F2seuqLNvjB7ER5ks/edit?usp=sharing)
+
+
 ***
 
 ## 1주차
