@@ -45,6 +45,8 @@
 [2주차 Daily Scrum](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week2:-Daily-Scrum)
 <br>
 
+[2주차 데모 시나리오](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week2:-Demo-Scenario)
+<br>
 ***
 
 ## 3주차
