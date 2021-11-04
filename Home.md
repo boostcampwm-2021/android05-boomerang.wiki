@@ -28,7 +28,10 @@
 ## 2주차
 
 [2주차 Sprint 계획](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week2:-Weekly-Sprint-Plan)
+<br>
+
 [2주차 Daily Scrum](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week2:-Daily-Scrum)
+<br>
 
 ***
 
