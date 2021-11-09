@@ -51,7 +51,10 @@
 
 ## 3주차
 
-
+[3주차 Sprint 게획](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week3:-Weekly-Sprint-Plan)
+<br>
+[3주차 Daily Scrum](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week3:-Daily-Scrum)
+<br>
 
 ***
 
