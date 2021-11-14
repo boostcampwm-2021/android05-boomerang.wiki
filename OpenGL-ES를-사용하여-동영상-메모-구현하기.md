@@ -36,15 +36,39 @@ OpenGL ES는 약간 복잡한데, 모든 안드로이드 기기가 2.0을 지원
 ## EGL
 OpenGL ES로 렌더링하기에 앞서, EGL을 생성, 초기화하여야 한다.
 
-EGL은 
+EGL은 OpenGL ES를 포함한 크로노스의 렌더링 API들과 OS의 윈도우 시스템(안드로이드에서는 WindowManager) 간의 인터페이스를 제공한다.
+렌더링된 결과를 디스플레이에 표시해야 하는데 각 OS마다 표시하는 방법이 다르고, 이를 구현하는 인터페이스도 다르기 때문에 다양한 플랫폼에서 쓰이는 OpenGL ES에서는 이를 EGL을 통해 연결하는 것이다.
 
+### EGLDisplay
 
+렌더링 할 수 있는 하드웨어 리소스를 얻어 EGL이 하드웨어의 API를 사용할 수 있도록 하는 과정
 
-## 동영상을 Texture로 사용
+```kotlin
+eglDisplay = EGL14.eglGetDisplay(EGL14.EGL_DEFAULT_DISPLAY)
+if (eglDisplay === EGL14.EGL_NO_DISPLAY) throw Exception("EGLDisplay 가져오기 실패")
+```
+
+### EGL 초기화
+
+위의 EGLDisplay를 필요로 함
+
+```kotlin
+if (!EGL14.eglInitialize(eglDisplay, version, 0, version, 0)) throw Exception("EGL 초기화 실패")
+```
+
+### EGL 렌더링 API 설정
+
+OpenGL ES를 사용할 것을 지정
+
+```kotlin
+if (!EGL14.eglBindAPI(EGL14.EGL_OPENGL_ES_API)) throw Exception("EGL 렌더링 API 설정 실패")
+```
+
+(이후 작성중)
 
 # 문제점 & 해결 과정
 
 ## 출력되는 동영상의 초당 프레임이 너무 낮음
-
+`glBlitFrameBuffer()` 사용함
 
 # 남은 과정들
