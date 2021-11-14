@@ -39,6 +39,8 @@ OpenGL ES로 렌더링하기에 앞서, EGL을 생성, 초기화하여야 한다
 EGL은 OpenGL ES를 포함한 크로노스의 렌더링 API들과 OS의 윈도우 시스템(안드로이드에서는 WindowManager) 간의 인터페이스를 제공한다.
 렌더링된 결과를 디스플레이에 표시해야 하는데 각 OS마다 표시하는 방법이 다르고, 이를 구현하는 인터페이스도 다르기 때문에 다양한 플랫폼에서 쓰이는 OpenGL ES에서는 이를 EGL을 통해 연결하는 것이다.
 
+프로젝트에서 EGL을 설정한 과정은 아래 작성한 순서대로이다. 
+
 ### EGLDisplay
 
 렌더링 할 수 있는 하드웨어 리소스를 얻어 EGL이 하드웨어의 API를 사용할 수 있도록 하는 과정
@@ -64,7 +66,27 @@ OpenGL ES를 사용할 것을 지정
 if (!EGL14.eglBindAPI(EGL14.EGL_OPENGL_ES_API)) throw Exception("EGL 렌더링 API 설정 실패")
 ```
 
-(이후 작성중)
+### EGLConfig
+
+OS의 WindowManager가 제공하는 기능들을 가지고 있음
+EGLConfig를 통해 EGLContext와 EGLSurface를 생성할 수 있음
+
+### EGLContext
+
+`EGL14.eglBindAPI(EGL14.EGL_OPENGL_ES_API)`로 OpenGL ES를 선택하였으니 OpenGL ES의 Context를 생성함
+생성할 OpenGL ES의 버전을 고를 수 있음. 3.0 버전으로 시도하고 실패시 2.0 버전을 다시 시도
+
+### EGLSurface
+생성자로 위의 EGLDisplay와 EGLConfig가 필요함
+
+### EGL 설정 마무리
+
+위의 코드들을 EGL에서 사용하도록 설정
+
+```kotlin
+if (!EGL14.eglMakeCurrent(eglDisplay, eglSurface, eglSurface, eglContext)) throw Exception("EGL Current 설정 실패")
+```
+
 
 # 문제점 & 해결 과정
 
