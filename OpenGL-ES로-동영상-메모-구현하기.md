@@ -88,10 +88,14 @@ EGLConfig를 통해 EGLContext와 EGLSurface를 생성할 수 있음
 if (!EGL14.eglMakeCurrent(eglDisplay, eglSurface, eglSurface, eglContext)) throw Exception("EGL Current 설정 실패")
 ```
 
+## SurfaceTexture
+동영상 이미지 스트림을 SurfaceTexture에서 받음
+(여기서부터 작성해야 함. 이미지 스트림 소비자로서, 이미지 스트림 생성자인 MediaPlayer에 Surface를 제공함)
+
 
 # 문제점 & 해결 과정
 
 ## 출력되는 동영상의 초당 프레임이 너무 낮음
-`glBlitFrameBuffer()` 사용함
+`glBlitFrameBuffer()` 사용하여 두 번 그릴 것을 한 번만 그림
 
 # 남은 과정들
