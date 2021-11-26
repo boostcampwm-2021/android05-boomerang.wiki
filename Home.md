@@ -80,10 +80,13 @@
 ## 5주차
 [5주차 Daily Scrum](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week5:-Daily-Scrum)
 <br>
-[5w주차 회고](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week5:-%ED%9A%8C%EA%B3%A0)
+
+[5주차 회고](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week5:-%ED%9A%8C%EA%B3%A0)
 <br>
+
 [5주차 멘토 만남](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week5:-Meeting-With-Mento)
 <br>
+
 ***
 
 ## 6주차
