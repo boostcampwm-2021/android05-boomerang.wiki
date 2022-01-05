@@ -90,3 +90,11 @@
 ***
 
 ## 6주차
+
+[6주차 Daily Scrum](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week6:-Daily-Scrum)
+<br>
+
+[6주차 최종 계획 회의](https://github.com/boostcampwm-2021/android05-boomerang/wiki/Week6:-%EC%B5%9C%EC%A2%85-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+<br>
+
+***
